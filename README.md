@@ -194,5 +194,5 @@ npm run build
 MapMyServer is open-source software licensed under the [MIT License](LICENSE).
 
 <!-- autobot:start -->
-<!-- s:050f3bfa t:2026-12-30T15:00:18.325Z a:security audit b:8798 -->
+<!-- s:c3cb41a7 t:2026-12-31T09:34:27.688Z a:schema migration b:5349 -->
 <!-- autobot:end -->
